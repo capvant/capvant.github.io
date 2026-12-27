@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capvant for developers | Business funding in your product</title>
+<meta name="description" content="Open code for Capvant: a remote MCP server, npm and Python packages, webhook tools and an n8n node to look up business funding in nine countries.">
+<link rel="canonical" href="https://capvant.github.io/">
+<link rel="icon" href="capvant.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="https://capvant.com"><img src="capvant.svg" alt="" width="32" height="32">Capvant</a><a class="button" href="https://docs.capvant.com">Read the docs</a></header>
+<main>
+<h1>Let your users find business funding without leaving your product</h1>
+<p class="lead"><a href="https://capvant.com">Capvant</a> compares funding options for businesses in nine countries. This page collects the open code you can use today.</p>
+
+<h2>Try it in ten seconds</h2>
+<pre><code>npx capvant</code></pre>
+<p>Five questions, then the kinds of funding that could fit and a link to <a href="https://capvant.com">capvant.com</a>. No key, no account.</p>
+
+<h2>Pick your way in</h2>
+<ul class="grid">
+<li><a href="https://docs.capvant.com/docs/mcp"><b>MCP server</b><span>Let an AI assistant look up funding types, papers and options.</span></a></li>
+<li><a href="https://www.npmjs.com/package/capvant"><b>npm package</b><span>Command line and JavaScript client.</span></a></li>
+<li><a href="https://pypi.org/project/capvant/"><b>Python package</b><span>The same lookups in Python.</span></a></li>
+<li><a href="https://pypi.org/project/langchain-capvant/"><b>LangChain tools</b><span>Ready-made tools for your agent.</span></a></li>
+<li><a href="https://www.npmjs.com/package/n8n-nodes-capvant"><b>n8n node</b><span>Create referrals and follow their status in a workflow.</span></a></li>
+<li><a href="https://hub.docker.com/r/capvant/webhook-relay"><b>Webhook relay</b><span>Checks every signature and writes one clean log line per event.</span></a></li>
+<li><a href="https://github.com/capvant/webhook-check"><b>Webhook check</b><span>A GitHub Action that sends good and forged deliveries to your endpoint.</span></a></li>
+<li><a href="https://www.postman.com/capvant-830563/capvant-partner-api/overview"><b>Postman collection</b><span>Every Partner API request, ready to run in the sandbox.</span></a></li>
+</ul>
+
+<h2>From referral to funded</h2>
+<ol>
+<li><b>Create a lead.</b> <code>POST /leads</code> takes what you have. Add the rest later with <code>PATCH</code>.</li>
+<li><b>Submit it.</b> Nothing is matched until you call <code>POST /leads/{id}/submit</code>.</li>
+<li><b>Follow it.</b> Webhooks tell you when an offer arrives and when the business is funded.</li>
+</ol>
+<p>The <a href="https://docs.capvant.com/docs/guides/partner-api">Partner API guide</a> explains every step. Partners earn a share of Capvant's commission when a referral funds. <a href="https://capvant.com/us/partners">See the partner program</a>.</p>
+
+<h2>Looking for funding yourself?</h2>
+<p>Choose where your business is registered: <a href="https://capvant.com/us">United States</a>, <a href="https://capvant.com/uk">United Kingdom</a>, <a href="https://capvant.com/ie">Ireland</a>, <a href="https://capvant.com/de">Germany</a>, <a href="https://capvant.com/nl">Netherlands</a>, <a href="https://capvant.com/be">Belgium</a>, <a href="https://capvant.com/es">Spain</a>, <a href="https://capvant.com/dk">Denmark</a> or <a href="https://capvant.com/pl">Poland</a>.</p>
+</main>
+<footer><p>Capvant is a financial technology platform, not a bank or lender. Funding partners make every credit decision after their own checks.</p><p><a href="https://capvant.com">capvant.com</a> · <a href="https://capvant.com/privacy-policy">Privacy</a> · <a href="https://capvant.com/terms-of-service">Terms</a> · <a href="https://github.com/capvant">GitHub</a> · <a href="mailto:partners@capvant.com">partners@capvant.com</a></p></footer>
+</body>
+</html>
